@@ -339,6 +339,20 @@
   .check-card ul{margin:0;padding:0;list-style:none;display:grid;gap:.65rem}
   .check-card li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2);font-size:.97rem}
   .check-card li svg{width:18px;height:18px;flex:none;color:var(--accent);margin-top:.2rem}
+  .review-list{display:grid;gap:1.1rem;margin:1.4rem 0 1.6rem}
+  .review-card{background:var(--surface-2);border:1px solid var(--line);border-radius:18px;padding:1.4rem 1.45rem}
+  .review-head{display:flex;align-items:center;gap:.9rem}
+  .review-avatar{width:48px;height:48px;flex:none;border-radius:50%;background:var(--gold-soft);color:var(--accent-strong);font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.15rem;display:grid;place-items:center}
+  @media (prefers-color-scheme:dark){.review-avatar{background:#3a2c0c;color:var(--gold)}}
+  .review-name{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.12rem;line-height:1.2}
+  .review-place{color:var(--muted);font-size:.92rem;font-weight:600}
+  .review-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}
+  .stars{display:inline-flex;gap:.12rem;color:var(--gold);line-height:1}
+  .stars svg{width:19px;height:19px}
+  .stars .off{color:var(--line)}
+  .review-score{font-weight:800}
+  .review-when{color:var(--muted);font-size:.93rem;font-weight:600}
+  .review-quote{margin:.85rem 0 0!important;color:var(--ink)!important;font-size:1.08rem!important;line-height:1.5}
   .invite{background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);border-radius:24px;padding:2rem clamp(1.4rem,4vw,2.4rem);display:flex;flex-wrap:wrap;gap:1.2rem 2rem;align-items:center;justify-content:space-between}
   @media (prefers-color-scheme:dark){.invite{background:#2a2110}}
   .invite h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;max-width:30rem}
@@ -648,8 +662,8 @@
     <div class="wrap">
       <div class="invite">
         <div>
-          <h2>First client stories are being written now.</h2>
-          <p>I&rsquo;m taking on my first client projects, so this space is ready for real words from real buyers — no invented quotes. Until then, judge me by the published films.</p>
+          <h2>What buyers are saying.</h2>
+          <p>Real words from real buyers, shared exactly as they wrote them — read them on the Testimonials page, and judge me by the published films too.</p>
         </div>
         <div class="invite-ctas">
           <a class="btn btn-gold" href="#/testimonials">Visit Testimonials</a>
@@ -742,7 +756,7 @@
     <div class="wrap page-hero-in">
       <p class="crumbs"><a href="#/home">Home</a> &nbsp;/&nbsp; Testimonials</p>
       <h1>Testimonials — <span class="gold">earned, not invented.</span></h1>
-      <p class="lead">I&rsquo;m building my client work now, so you won&rsquo;t find made-up quotes here. This page is ready for the first real ones — and in the meantime, everything below is proof you can check today.</p>
+      <p class="lead">Real words from real buyers, shared exactly as they wrote them — and below, proof you can check today.</p>
     </div>
   </div>
 
@@ -750,12 +764,38 @@
     <div class="wrap testi-grid">
       <div class="testi-panel">
         <span class="quote-mark" aria-hidden="true">&ldquo;</span>
-        <h2>Your words could be the first ones here.</h2>
-        <p>Every film in Projects was made, finished and published by me — that&rsquo;s the standard your project will be held to. When your video is done and you&rsquo;re proud of it, I&rsquo;d be honoured to share your words on this page, with your name and a link to your song, book or brand.</p>
-        <div class="testi-steps">
-          <div class="testi-step"><span class="n">1</span><div><b>Watch the proof first</b><span>Six published films, public on YouTube and Facebook — no stock clips, no mock-ups.</span></div></div>
-          <div class="testi-step"><span class="n">2</span><div><b>Approve your finished film</b><span>You see the completed video and approve it before it&rsquo;s final. No surprises.</span></div></div>
-          <div class="testi-step"><span class="n">3</span><div><b>Share your story, if you&rsquo;re happy</b><span>Only with your permission — your testimonial, your name, your link, right here.</span></div></div>
+        <h2>What buyers say</h2>
+        <div class="review-list">
+          <article class="review-card">
+            <div class="review-head">
+              <span class="review-avatar" aria-hidden="true">T</span>
+              <div>
+                <div class="review-name">T.C.</div>
+                <div class="review-place">United States</div>
+              </div>
+            </div>
+            <div class="review-meta">
+              <span class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span>
+              <span class="review-score">5</span>
+              <span class="review-when">3 weeks ago</span>
+            </div>
+            <blockquote class="review-quote">Great quality work!</blockquote>
+          </article>
+          <article class="review-card">
+            <div class="review-head">
+              <span class="review-avatar" aria-hidden="true">B</span>
+              <div>
+                <div class="review-name">barlbaykal</div>
+                <div class="review-place">Germany</div>
+              </div>
+            </div>
+            <div class="review-meta">
+              <span class="stars" role="img" aria-label="Rated 4 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span>
+              <span class="review-score">4</span>
+              <span class="review-when">1 week ago</span>
+            </div>
+            <blockquote class="review-quote">VERY PROFESSIONAL AND VERY GOOD AT HIS WORL FASTER THAN I EXPECTED</blockquote>
+          </article>
         </div>
         <div class="invite-ctas">
           <a class="btn btn-gold" href="#/contact">Start your project</a>
